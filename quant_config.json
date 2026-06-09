@@ -1,0 +1,16 @@
+{
+  "_comment": "Configurazione per il loader IQ4_XS di Qwen‑3.6‑35B‑A3B per attivare la sparsità MoE e impostare la quantizzazione a 4‑bit.",
+  "quantization": {
+    "type": "IQ4_XS",
+    "bits": 4,
+    "group_size": 32
+  },
+  "moe": {
+    "num_experts": 64,
+    "top_k": 2,
+    "activation_sparsity": true,
+    "sparsity_threshold": 0.1,
+    "chunk_size": 128,
+    "expert_cache_size": 8
+  }
+}
